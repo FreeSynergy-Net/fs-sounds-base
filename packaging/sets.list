@@ -1,0 +1,7 @@
+# One line per package (`fs-blueprint package set`): KIND|FOLDER|SPDX|LICENCE-FILE[,...]|REQUIRES[,...]
+# The audio is CC0-1.0 (LICENSE-AUDIO).
+sounds|fs-glass|CC0-1.0|LICENSE-AUDIO|
+sounds|fs-mechanical|CC0-1.0|LICENSE-AUDIO|
+sounds|fs-minimal|CC0-1.0|LICENSE-AUDIO|
+sounds|fs-soft|CC0-1.0|LICENSE-AUDIO|
+sounds|fs-arcade|CC0-1.0|LICENSE-AUDIO|fs-sounds-minimal

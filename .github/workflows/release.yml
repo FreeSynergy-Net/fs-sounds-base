@@ -1,0 +1,22 @@
+# Release of the set packages: one signed noarch RPM per line of packaging/sets.list, version = tag (fs-tool-release release.yml, kind data).
+# NOT READY: the pin below does not yet contain `fs-blueprint package set` and the sets.list path (a tag would fail, nothing is published).
+# Raise it to the fs-tool-release commit on main made by the pin rounds AFTER both landed, before the first tag.
+name: release
+on:
+  push: { tags: ["v*"] }
+permissions:
+  actions: read     # the release waits for the check run of the tag
+  contents: write
+  id-token: write
+  attestations: write
+  packages: write   # asked by the (skipped) container job, GitHub checks it anyway
+jobs:
+  release:
+    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/release.yml@4bc28fdafde77993ca1459ca33338671679757ab
+    with:
+      kind: data
+      windows-targets: ""
+      macos: false
+    secrets:
+      GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
+      GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
