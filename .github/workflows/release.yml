@@ -12,7 +12,7 @@ permissions:
   packages: write   # asked by the (skipped) container job, GitHub checks it anyway
 jobs:
   release:
-    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/release.yml@4bc28fdafde77993ca1459ca33338671679757ab
+    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/release.yml@9704a1d670c107a31b8cd8dad2a7e5dbad1fadbb
     with:
       kind: data
       windows-targets: ""
