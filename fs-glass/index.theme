@@ -1,0 +1,7 @@
+[Sound Theme]
+Name=FS Glass
+Comment=UI sounds from the uisfx pack "glass" (CC0-1.0), renamed to freedesktop sound names, converted to Vorbis.
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo
